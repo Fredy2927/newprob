@@ -1,0 +1,9 @@
+numpy
+scipy
+pandas
+plotly
+streamlit
+rich
+yfinance
+requests
+py-clob-client

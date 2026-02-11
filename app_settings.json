@@ -1,0 +1,6 @@
+{
+  "permanent_bankroll": 30.0,
+  "permanent_kelly_fraction": 0.3,
+  "risk_free_auto_fetch": true,
+  "risk_free_manual_percent": 4.0
+}
